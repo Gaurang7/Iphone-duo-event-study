@@ -39,7 +39,7 @@ Stars mark statistical significance: \*\*\* p<0.01, \*\* p<0.05, \* p<0.10.
 | Micron | 85.3% | 50.7% | -34.7% | 0.194 |
 | Samsung Electronics | 104.5% | 57.3% | -47.3% | 0.224 |
 
-Apple GARCH(1,1): alpha = 0.081, beta = 0.813, persistence = 0.894 (a volatility shock loses half its effect in about 6 trading days).
+Apple GARCH(1,1): alpha = 0.080, beta = 0.816, persistence = 0.896 (a volatility shock loses half its effect in about 6 trading days).
 
 #### What options traders expected (Apple implied volatility, VXAPL)
 
